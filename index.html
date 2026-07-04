@@ -1,0 +1,396 @@
+<!DOCTYPE html>
+
+<html class="scroll-smooth" lang="es"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>Luz Esencial Yoga - San Agustín del Guadalix</title>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600&amp;family=Literata:opsz,wght@7..72,400;500;600&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script id="tailwind-config">
+        tailwind.config = {
+            darkMode: "class",
+            theme: {
+                extend: {
+                    colors: {
+                        "surface-container-high": "#e9e8e6",
+                        "inverse-on-surface": "#f1f1ef",
+                        "on-primary-fixed-variant": "#334d36",
+                        "tertiary-container": "#cca830",
+                        "surface-dim": "#dadad8",
+                        "on-surface": "#1a1c1b",
+                        "on-primary": "#ffffff",
+                        "on-surface-variant": "#434842",
+                        "on-error": "#ffffff",
+                        "on-error-container": "#93000a",
+                        "secondary-fixed": "#f0dbfa",
+                        "background": "#faf9f7",
+                        "secondary-fixed-dim": "#d3c0dd",
+                        "on-secondary": "#ffffff",
+                        "surface-container-lowest": "#ffffff",
+                        "outline": "#737971",
+                        "surface-tint": "#4a654d",
+                        "on-secondary-fixed": "#23162c",
+                        "error-container": "#ffdad6",
+                        "primary": "#47614a",
+                        "on-secondary-container": "#6e5f78",
+                        "primary-fixed": "#cceacc",
+                        "surface-container-highest": "#e3e2e0",
+                        "on-primary-container": "#efffec",
+                        "inverse-surface": "#2f3130",
+                        "secondary-container": "#f0dbfa",
+                        "surface-container": "#efeeec",
+                        "on-tertiary": "#ffffff",
+                        "outline-variant": "#c3c8bf",
+                        "surface": "#faf9f7",
+                        "primary-fixed-dim": "#b1ceb1",
+                        "surface-container-low": "#f4f3f1",
+                        "tertiary-fixed-dim": "#e9c349",
+                        "tertiary": "#735c00",
+                        "error": "#ba1a1a",
+                        "surface-variant": "#e3e2e0",
+                        "primary-container": "#5f7a61",
+                        "surface-bright": "#faf9f7",
+                        "on-secondary-fixed-variant": "#504159",
+                        "on-background": "#1a1c1b",
+                        "secondary": "#685972",
+                        "on-tertiary-fixed": "#241a00",
+                        "on-primary-fixed": "#07200e",
+                        "tertiary-fixed": "#ffe088",
+                        "on-tertiary-container": "#4f3e00",
+                        "inverse-primary": "#b1ceb1",
+                        "on-tertiary-fixed-variant": "#574500"
+                    },
+                    borderRadius: {
+                        "DEFAULT": "0.25rem",
+                        "lg": "0.5rem",
+                        "xl": "0.75rem",
+                        "full": "9999px"
+                    },
+                    spacing: {
+                        "container-max": "1200px",
+                        "section-gap": "120px",
+                        "margin-desktop": "48px",
+                        "margin-mobile": "16px",
+                        "gutter": "24px",
+                        "unit": "8px"
+                    },
+                    fontFamily: {
+                        "label-md": ["Plus Jakarta Sans"],
+                        "label-sm": ["Plus Jakarta Sans"],
+                        "headline-sm": ["Literata"],
+                        "headline-md": ["Literata"],
+                        "body-md": ["Plus Jakarta Sans"],
+                        "display-lg-mobile": ["Literata"],
+                        "body-lg": ["Plus Jakarta Sans"],
+                        "display-lg": ["Literata"]
+                    },
+                    fontSize: {
+                        "label-md": ["14px", { lineHeight: "20px", letterSpacing: "0.05em", fontWeight: "600" }],
+                        "label-sm": ["12px", { lineHeight: "16px", letterSpacing: "0.02em", fontWeight: "500" }],
+                        "headline-sm": ["24px", { lineHeight: "32px", fontWeight: "500" }],
+                        "headline-md": ["32px", { lineHeight: "40px", fontWeight: "500" }],
+                        "body-md": ["16px", { lineHeight: "24px", fontWeight: "400" }],
+                        "display-lg-mobile": ["36px", { lineHeight: "42px", fontWeight: "600" }],
+                        "body-lg": ["18px", { lineHeight: "28px", fontWeight: "400" }],
+                        "display-lg": ["48px", { lineHeight: "56px", letterSpacing: "-0.02em", fontWeight: "600" }]
+                    }
+                }
+            }
+        }
+    </script>
+<style>
+        .material-symbols-outlined {
+            font-variation-settings: 'FILL' 0, 'wght' 400, 'GRAD' 0, 'opsz' 24;
+        }
+        .material-symbols-outlined.filled {
+            font-variation-settings: 'FILL' 1, 'wght' 400, 'GRAD' 0, 'opsz' 24;
+        }
+        .glass-panel {
+            background: rgba(250, 249, 247, 0.7);
+            backdrop-filter: blur(12px);
+            -webkit-backdrop-filter: blur(12px);
+            border: 1px solid rgba(255, 255, 255, 0.5);
+        }
+        .ambient-shadow {
+            box-shadow: 0 10px 40px rgba(71, 97, 74, 0.04);
+        }
+        .text-gradient-gold {
+            background: linear-gradient(135deg, #735c00 0%, #cca830 100%);
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+        }
+        .bg-pattern-dots {
+            background-image: radial-gradient(#cca830 1px, transparent 1px);
+            background-size: 20px 20px;
+            opacity: 0.1;
+        }
+        
+        /* Smooth reveal animation */
+        .reveal {
+            opacity: 0;
+            transform: translateY(30px);
+            transition: all 0.8s cubic-bezier(0.4, 0, 0.2, 1);
+        }
+        .reveal.active {
+            opacity: 1;
+            transform: translateY(0);
+        }
+    </style>
+</head>
+<body class="bg-surface text-on-surface font-body-md antialiased overflow-x-hidden">
+<!-- Navigation (TopNavBar Component) -->
+<nav class="fixed top-0 w-full z-50 bg-surface/80 dark:bg-surface-dim/80 backdrop-blur-md shadow-[0_4px_40px_rgba(74,101,77,0.04)] shadow-sm">
+<div class="flex justify-between items-center w-full px-margin-desktop py-4 max-w-container-max mx-auto">
+<a class="font-headline-md text-headline-md font-medium text-primary dark:text-primary-fixed" href="#">
+                Luz Esencial
+            </a>
+<div class="hidden md:flex items-center space-x-8">
+<a class="text-primary dark:text-primary-fixed-dim font-bold border-b-2 border-primary dark:border-primary-fixed-dim pb-1 font-label-md text-label-md hover:bg-primary-container/10 transition-all duration-500 ease-[cubic-bezier(0.4,0,0.2,1)]" href="#inicio">Inicio</a>
+<a class="text-on-surface-variant dark:text-on-surface hover:text-primary transition-colors duration-300 font-label-md text-label-md hover:bg-primary-container/10 transition-all duration-500 ease-[cubic-bezier(0.4,0,0.2,1)]" href="#sobre-nosotros">Sobre Nosotros</a>
+<a class="text-on-surface-variant dark:text-on-surface hover:text-primary transition-colors duration-300 font-label-md text-label-md hover:bg-primary-container/10 transition-all duration-500 ease-[cubic-bezier(0.4,0,0.2,1)]" href="#clases">Clases</a>
+<a class="text-on-surface-variant dark:text-on-surface hover:text-primary transition-colors duration-300 font-label-md text-label-md hover:bg-primary-container/10 transition-all duration-500 ease-[cubic-bezier(0.4,0,0.2,1)]" href="#horarios">Horarios</a>
+<a class="text-on-surface-variant dark:text-on-surface hover:text-primary transition-colors duration-300 font-label-md text-label-md hover:bg-primary-container/10 transition-all duration-500 ease-[cubic-bezier(0.4,0,0.2,1)]" href="#testimonios">Testimonios</a>
+</div>
+<div class="flex items-center space-x-4">
+<a class="hidden md:inline-flex items-center justify-center px-6 py-3 bg-primary text-on-primary font-label-md text-label-md rounded-full hover:bg-primary-container hover:text-on-primary-container transition-colors duration-300 shadow-sm active:scale-95 transition-transform" href="#reservar">
+                    Reservar Ahora
+                </a>
+<button class="md:hidden text-primary p-2">
+<span class="material-symbols-outlined text-3xl">menu</span>
+</button>
+</div>
+</div>
+</nav>
+<main class="pt-[80px]">
+<!-- Hero Section -->
+<section class="relative min-h-[90vh] flex items-center justify-center overflow-hidden px-margin-mobile md:px-margin-desktop pt-8" id="inicio">
+<div class="absolute inset-0 z-0">
+<div class="bg-cover bg-center w-full h-full opacity-60" data-alt="A serene, minimalist photography of a well-lit yoga studio with natural sunlight streaming through large windows onto light wood floors. Gentle shadows play across the room. Subtle plants frame the edges. The mood is incredibly calm, airy, and inviting, perfectly aligning with a 'warm minimalism' aesthetic using soft whites, pale greens, and natural textures." style="background-image: url('https://lh3.googleusercontent.com/aida-public/AB6AXuB8xtZOGJqrZwGveuGo9dT6DEqoJ6uwptYw7ylSRkohSpEE7FZhpUdwuQgkWS7jstfmiWH_nqzsCee087MR-tr4ktA87ZBZOyOdbKtlypPBEegt6gPqIGM_oUuC_4TJ2hmWUQLfdxkPAdpXCJ_bpzSygIWamACtB-iy3vSsx1ZqzCbsSll9OFyA1vgTgAyWifH0CFHhb5ogo24nFNoqw6to2rQCKWWAF_8TpGfPkO3s5Emyo74QJtkPpw')"></div>
+<div class="absolute inset-0 bg-gradient-to-b from-surface/40 via-surface/80 to-surface"></div>
+</div>
+<div class="relative z-10 max-w-container-max mx-auto w-full grid grid-cols-1 md:grid-cols-12 gap-gutter items-center">
+<div class="md:col-span-8 lg:col-span-7 flex flex-col space-y-8 reveal active">
+<div class="inline-flex items-center space-x-2 bg-surface-container/50 backdrop-blur-sm px-4 py-2 rounded-full w-fit border border-surface-variant">
+<span class="material-symbols-outlined filled text-tertiary text-sm">spa</span>
+<span class="font-label-sm text-label-sm text-primary tracking-widest uppercase">Luz Esencial Yoga</span>
+</div>
+<h1 class="font-display-lg-mobile md:font-display-lg text-display-lg-mobile md:text-display-lg text-on-surface">
+                        Yoga y consciencia para <span class="text-primary italic">todos</span> en San Agustín del Guadalix
+                    </h1>
+<p class="font-body-lg text-body-lg text-on-surface-variant max-w-2xl leading-relaxed">
+                        Práctica de Yoga para TODOS. Un espacio creado desde la serenidad y la luz para acompañarte en tu viaje hacia el equilibrio físico y mental.
+                    </p>
+<div class="flex flex-col sm:flex-row space-y-4 sm:space-y-0 sm:space-x-4 pt-4">
+<a class="inline-flex items-center justify-center px-8 py-4 bg-primary text-on-primary font-label-md text-label-md rounded-full hover:bg-primary-container hover:text-on-primary-container transition-all duration-300 shadow-lg shadow-primary/20 hover:shadow-xl hover:-translate-y-1" href="#horarios">
+                            Reserva tu clase
+                        </a>
+<a class="inline-flex items-center justify-center px-8 py-4 bg-transparent border-2 border-secondary-fixed-dim text-secondary font-label-md text-label-md rounded-full hover:bg-secondary-fixed hover:text-on-secondary-fixed transition-all duration-300" href="#horarios">
+                            Ver horarios
+                        </a>
+</div><div class="mt-12 grid grid-cols-1 md:grid-cols-3 gap-6 max-w-3xl">
+<div class="bg-surface-container-lowest/50 backdrop-blur-sm p-4 rounded-xl border border-surface-variant/20 shadow-sm">
+<div class="flex text-tertiary mb-2">
+<span class="material-symbols-outlined text-sm filled">spa</span>
+<span class="material-symbols-outlined text-sm filled">spa</span>
+<span class="material-symbols-outlined text-sm filled">spa</span>
+<span class="material-symbols-outlined text-sm filled">spa</span>
+<span class="material-symbols-outlined text-sm filled">spa</span>
+</div>
+<p class="font-body-md text-sm text-on-surface-variant italic mb-2">"Un espacio de paz absoluta. Las clases de sonido son transformadoras."</p>
+<span class="font-label-sm text-primary">Elena M.</span>
+</div>
+<div class="bg-surface-container-lowest/50 backdrop-blur-sm p-4 rounded-xl border border-surface-variant/20 shadow-sm">
+<div class="flex text-tertiary mb-2">
+<span class="material-symbols-outlined text-sm filled">spa</span>
+<span class="material-symbols-outlined text-sm filled">spa</span>
+<span class="material-symbols-outlined text-sm filled">spa</span>
+<span class="material-symbols-outlined text-sm filled">spa</span>
+<span class="material-symbols-outlined text-sm filled">spa</span>
+</div>
+<p class="font-body-md text-sm text-on-surface-variant italic mb-2">"Yoga accesible de verdad. Me siento bienvenida y respetada en cada sesión."</p>
+<span class="font-label-sm text-primary">Ricardo G.</span>
+</div>
+<div class="bg-surface-container-lowest/50 backdrop-blur-sm p-4 rounded-xl border border-surface-variant/20 shadow-sm">
+<div class="flex text-tertiary mb-2">
+<span class="material-symbols-outlined text-sm filled">spa</span>
+<span class="material-symbols-outlined text-sm filled">spa</span>
+<span class="material-symbols-outlined text-sm filled">spa</span>
+<span class="material-symbols-outlined text-sm filled">spa</span>
+<span class="material-symbols-outlined text-sm filled">spa</span>
+</div>
+<p class="font-body-md text-sm text-on-surface-variant italic mb-2">"La mejor decisión para mi bienestar. El ambiente es cálido y muy profesional."</p>
+<span class="font-label-sm text-primary">Sofía L.</span>
+</div>
+</div>
+</div>
+</div>
+</section><section class="px-margin-mobile md:px-margin-desktop py-12 bg-surface">
+<div class="max-w-container-max mx-auto">
+<div class="grid grid-cols-1 md:grid-cols-3 gap-gutter">
+<div class="reveal active overflow-hidden rounded-xl ambient-shadow group">
+<div class="aspect-[4/3] w-full bg-cover bg-center transition-transform duration-500 group-hover:scale-105" style="background-image: url('https://lh3.googleusercontent.com/aida-public/AB6AXuANoziTvxHEzh0uVuIJbIvi9hEnQ1vW0i3X3dVIiJoTd3onZaiaSjLkNdzM3PTQBJ6v49hPemK_5jNUr7kLF1DsgG4WET9GsD66kkV_pJU9CLIjzX7mZTzIBR0AR1_9URjgU8EREbcKiFp1UQR7HOfGYkdwz3k7qNCIPu_bsr2cgb3IdIB09iRmp_merWCYkJ5fq1lrLmYDGIcgMbB5tEtV1K7jYZeJOk8k7mD5gWDlMMefC2_0O7zQLw')"></div>
+</div>
+<div class="reveal active overflow-hidden rounded-xl ambient-shadow group">
+<div class="aspect-[4/3] w-full bg-cover bg-center transition-transform duration-500 group-hover:scale-105" style="background-image: url('https://lh3.googleusercontent.com/aida-public/AB6AXuC0a7C0OkzYAVGEkQgqil2LYYcTIRcHQgyCBvkYvLA3xVlUaZ8WSoLRJ_KfN7VcSBRUv9zKwtXhXhLSW2i6O5ZZCWLHdkIdtiLkJFjP3mb8qMr7-KW1xPE1r7kYPzBHHANBeGVUA2gFChANu4CmTQkjVirdafxvDmdfHP0kv-YmB2XUExpmPLyCld-H_ADhN8qHgYZ557JeEFt-s1zUifpVi-nL9MT0KOU2fKWCwR7Z0ACSDtsCQgguLg')"></div>
+</div>
+<div class="reveal active overflow-hidden rounded-xl ambient-shadow group">
+<div class="aspect-[4/3] w-full bg-cover bg-center transition-transform duration-500 group-hover:scale-105" style="background-image: url('https://lh3.googleusercontent.com/aida-public/AB6AXuB2V278zbo1AE5NAFGKPTAWwTV-63YUd7EtjBiTl3u9OUqL1RNuEeb4PUZsyJR65fMmZo3tc3C4Vw8qNWn_jt485r_Np8Qyf_UpWmB0cI0O5O4Eigbc_Vf4Rn9JKlfDFYGVG97IFJQMGqN1mHgivXL74BhqSEodkXPYi8UsCDgpFP7_WwIBnvLPrwdXVpBXF9OrGDfYOwm2TEGOlCUaK4CXkpjkK1A9R36-0_zdFNEb7XVGuX1B3KyNCQ')"></div>
+</div>
+</div>
+</div>
+</section><section class="px-margin-mobile md:px-margin-desktop py-section-gap bg-surface-container-low" id="clases">
+<div class="max-w-container-max mx-auto">
+<div class="grid grid-cols-1 md:grid-cols-12 gap-gutter items-center">
+<!-- Content Column -->
+<div class="md:col-span-6 space-y-8 reveal active">
+<div>
+<h2 class="font-headline-md text-headline-md text-on-surface mb-4">Clases y Talleres</h2>
+<div class="w-12 h-1 bg-tertiary-container rounded-full mb-6"></div>
+<p class="font-body-lg text-body-lg text-on-surface-variant leading-relaxed">
+                        Ofrecemos una variedad de prácticas diseñadas para nutrir tu cuerpo y calmar tu mente, desde Hatha Yoga suave hasta baños de sonido meditativos.
+                    </p>
+</div>
+<div class="space-y-4">
+<div class="bg-surface-container-lowest p-6 rounded-xl ambient-shadow border border-surface-variant/20">
+<h4 class="font-headline-sm text-primary mb-2">Yoga para Todos</h4>
+<p class="font-body-md text-on-surface-variant">Sesiones adaptadas a cualquier nivel, enfocadas en la alineación y la respiración.</p>
+</div>
+<div class="bg-surface-container-lowest p-6 rounded-xl ambient-shadow border border-surface-variant/20">
+<h4 class="font-headline-sm text-primary mb-2">Baños de Sonido</h4>
+<p class="font-body-md text-on-surface-variant">Relajación profunda con cuencos de cuarzo y gongs para equilibrar tu energía.</p>
+</div>
+</div>
+</div>
+<!-- Image Column -->
+<div class="md:col-span-6 reveal active">
+<div class="rounded-xl overflow-hidden ambient-shadow aspect-[4/3]">
+<img alt="Minimalist yoga scene with sound bowls" class="w-full h-full object-cover" src="https://lh3.googleusercontent.com/aida-public/AB6AXuBMQomNMQ3Tqpv5-g8NyRipbJIEJKxc89DcCczoOEA5lO_6b3dbbL8_D5bfYQoW1n28LzhvOUdxc_z7F89nTtFVVy6DB93GSzbG1F4cyMUj0ZXH3bj1oS5goKCasRnEhwIWlDqrRXedmY9C-EFq2bm0aA21Z4Q6Ao6uFC_YHYPS8jpIj9j6rK6NXd6xQyrS8HtFuDRmapuciDfi3su3GWK4wplzdbXx0nDGDbGUIbmEOb04Naxxjkcn6A"/>
+</div>
+</div>
+</div>
+</div>
+</section>
+<!-- About Us Bento Grid -->
+<section class="px-margin-mobile md:px-margin-desktop bg-surface-container-lowest pt-8" id="sobre-nosotros">
+<div class="max-w-container-max mx-auto">
+<div class="text-center mb-16 reveal active">
+<h2 class="font-headline-md text-headline-md text-on-surface mb-4">Sobre Nosotros</h2>
+<div class="w-12 h-1 bg-tertiary-container mx-auto rounded-full mb-6"></div>
+<p class="font-body-lg text-body-lg text-on-surface-variant max-w-2xl mx-auto">
+                        Nuestra intención es crear una comunidad sostenida por la luz, el respeto y la práctica consciente.
+                    </p>
+</div>
+<div class="grid grid-cols-1 md:grid-cols-12 gap-gutter auto-rows-[minmax(250px,auto)]">
+<!-- Historia Card -->
+<div class="md:col-span-8 bg-surface-container-low rounded-xl p-8 md:p-12 ambient-shadow reveal flex flex-col justify-center relative overflow-hidden active">
+<div class="absolute top-0 right-0 w-64 h-64 bg-primary-fixed/30 rounded-full blur-3xl -translate-y-1/2 translate-x-1/4"></div>
+<h3 class="font-headline-sm text-headline-sm text-primary mb-4 relative z-10">Nuestra Historia</h3>
+<p class="font-body-md text-body-md text-on-surface-variant leading-relaxed relative z-10">
+                            Luz Esencial nació de la profunda creencia de que el yoga debe ser accesible, sin importar la edad o la experiencia. Queríamos traer un soplo de aire fresco a San Agustín del Guadalix, un refugio donde dejar atrás el ruido diario y reconectar con lo verdaderamente importante a través del movimiento y la respiración consciente.
+                        </p>
+</div>
+<!-- Valores Card -->
+<div class="md:col-span-4 bg-secondary-fixed/20 rounded-xl p-8 ambient-shadow reveal flex flex-col justify-between border border-secondary-fixed-dim/50 active">
+<h3 class="font-headline-sm text-headline-sm text-secondary mb-6">Valores</h3>
+<ul class="space-y-4">
+<li class="flex items-start space-x-3">
+<span class="material-symbols-outlined text-tertiary mt-1 text-xl">brightness_empty</span>
+<div>
+<strong class="block font-label-md text-label-md text-on-surface">Accesibilidad</strong>
+<span class="font-body-md text-body-md text-on-surface-variant text-sm">Práctica adaptada para todos los cuerpos.</span>
+</div>
+</li>
+<li class="flex items-start space-x-3">
+<span class="material-symbols-outlined text-tertiary mt-1 text-xl">brightness_empty</span>
+<div>
+<strong class="block font-label-md text-label-md text-on-surface">Respeto</strong>
+<span class="font-body-md text-body-md text-on-surface-variant text-sm">Un espacio libre de juicios y expectativas.</span>
+</div>
+</li>
+<li class="flex items-start space-x-3">
+<span class="material-symbols-outlined text-tertiary mt-1 text-xl">brightness_empty</span>
+<div>
+<strong class="block font-label-md text-label-md text-on-surface">Comunidad</strong>
+<span class="font-body-md text-body-md text-on-surface-variant text-sm">Crecimiento conjunto en San Agustín del Guadalix.</span>
+</div>
+</li>
+</ul>
+</div>
+<!-- Profesores Images -->
+<div class="md:col-span-4 rounded-xl overflow-hidden ambient-shadow reveal active">
+<div class="w-full h-full min-h-[300px] bg-cover bg-center" data-alt="A portrait of a serene yoga instructor standing in a bright minimalist studio, soft natural light, warm minimal aesthetic, gentle smile, wearing comfortable neutral-toned yoga attire." style="background-image: url('https://lh3.googleusercontent.com/aida-public/AB6AXuBlcz5y6xY7ggUVQhuu4jg18gYy_M6OMM9m2jNNXrsaKxNrECqxXrPOVKxM82_DofkSq5whYKAgy-neVNry023QLVaR9JUlP6swHjiwlPPhh-uDKyN5JLa4sr4HfGrtRzMdqsbDv-zvhJT59UEBlR19QNAZwjaxjpHA_B2K5GUjoi-3F6zZJDqDw1Mo40IOpTvqOwy1JW_8zsKH_B3rUEsEDCxsOLZujHav5Jb_qyejZeHyt1lRFpk-Ug')"></div>
+</div>
+<div class="md:col-span-8 bg-primary text-on-primary rounded-xl p-8 md:p-12 ambient-shadow reveal flex flex-col justify-center active">
+<h3 class="font-headline-sm text-headline-sm mb-4">Nuestro Equipo</h3>
+<p class="font-body-md text-body-md text-primary-fixed-dim leading-relaxed mb-6">
+                            Profesores dedicados a guiarte con amor y paciencia. Cada instructor en Luz Esencial aporta una visión única, compartiendo un compromiso común: ayudarte a encontrar tu propia luz interior a través de la práctica constante y compasiva.
+                        </p>
+<a class="inline-flex items-center space-x-2 text-primary-fixed hover:text-white transition-colors w-fit" href="#clases">
+<span class="font-label-md text-label-md">Conoce las clases</span>
+<span class="material-symbols-outlined text-sm">arrow_forward</span>
+</a>
+</div>
+</div>
+</div>
+</section>
+</main>
+<!-- Footer Component -->
+<footer class="bg-surface-container-low dark:bg-inverse-surface w-full rounded-t-xl mt-24">
+<div class="grid grid-cols-1 md:grid-cols-4 gap-gutter px-margin-desktop py-section-gap max-w-container-max mx-auto">
+<div class="col-span-1 md:col-span-2 space-y-4">
+<h4 class="font-headline-sm text-headline-sm text-primary dark:text-primary-fixed">Luz Esencial</h4>
+<p class="font-body-md text-body-md text-on-surface-variant dark:text-surface-variant max-w-sm">
+                    Yoga y consciencia para todos en San Agustín del Guadalix. Tu espacio de paz y movimiento.
+                </p>
+</div>
+<div class="col-span-1 space-y-4">
+<h5 class="font-label-md text-label-md text-on-surface uppercase tracking-wider">Enlaces</h5>
+<div class="flex flex-col space-y-2">
+<a class="font-label-sm text-label-sm text-on-surface-variant dark:text-surface-variant hover:text-tertiary transition-colors duration-300 focus:outline-none focus:ring-2 focus:ring-primary/20 w-fit" href="#">Contacto</a>
+<a class="font-label-sm text-label-sm text-on-surface-variant dark:text-surface-variant hover:text-tertiary transition-colors duration-300 focus:outline-none focus:ring-2 focus:ring-primary/20 w-fit" href="#">Aviso Legal</a>
+<a class="font-label-sm text-label-sm text-on-surface-variant dark:text-surface-variant hover:text-tertiary transition-colors duration-300 focus:outline-none focus:ring-2 focus:ring-primary/20 w-fit" href="#">Privacidad</a>
+<a class="font-label-sm text-label-sm text-on-surface-variant dark:text-surface-variant hover:text-tertiary transition-colors duration-300 focus:outline-none focus:ring-2 focus:ring-primary/20 w-fit" href="#">Cookies</a>
+</div>
+</div>
+<div class="col-span-1 space-y-4">
+<h5 class="font-label-md text-label-md text-on-surface uppercase tracking-wider">Síguenos</h5>
+<div class="flex space-x-4">
+<a class="w-10 h-10 rounded-full bg-surface-container flex items-center justify-center text-primary hover:bg-primary hover:text-on-primary transition-colors duration-300" href="#">
+<span class="material-symbols-outlined">photo_camera</span>
+</a>
+<a class="w-10 h-10 rounded-full bg-surface-container flex items-center justify-center text-primary hover:bg-primary hover:text-on-primary transition-colors duration-300" href="#">
+<span class="material-symbols-outlined">public</span>
+</a>
+</div>
+</div>
+<div class="col-span-1 md:col-span-4 mt-12 pt-8 border-t border-surface-variant/20 flex flex-col md:flex-row justify-between items-center">
+<p class="font-label-sm text-label-sm text-on-surface-variant dark:text-surface-variant text-center md:text-left">
+                    © 2024 Luz Esencial Yoga - San Agustín del Guadalix. Todos los derechos reservados.
+                </p>
+</div>
+</div>
+</footer>
+<script>
+        // Simple Intersection Observer for scroll animations
+        document.addEventListener('DOMContentLoaded', () => {
+            const reveals = document.querySelectorAll('.reveal');
+            
+            const revealOnScroll = () => {
+                for (let i = 0; i < reveals.length; i++) {
+                    const windowHeight = window.innerHeight;
+                    const elementTop = reveals[i].getBoundingClientRect().top;
+                    const elementVisible = 100;
+                    
+                    if (elementTop < windowHeight - elementVisible) {
+                        reveals[i].classList.add('active');
+                    }
+                }
+            };
+            
+            window.addEventListener('scroll', revealOnScroll);
+            revealOnScroll(); // Trigger once on load
+        });
+    </script>
+</body></html>
